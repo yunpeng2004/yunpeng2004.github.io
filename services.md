@@ -25,13 +25,7 @@ description: Industry, teaching, and voluntary service of Yunpeng Chu.
     <div class="entry-list">
       <article class="entry-item">
         <span class="entry-marker">01</span>
-        <p><a href="https://www.stonybrook.edu/ams/academics/undergraduate/ug-courses/ams-315.html">AMS315 Data Analysis</a> at SBU: Teaching Assistent, 2026 Spring.</p>
-      </article>
-      <article class="entry-item">
-        <span class="entry-marker">02</span>
-        <p><a href="https://www.stonybrook.edu/ams/academics/undergraduate/ug-courses/ams-301.html">AMS301 Finite Mathematics Structures</a> at SBU: Teaching Assistent, 2026 fall.</p>
-      </article>
-    </div>
+        <p><a href="https://www.stonybrook.edu/ams/academics/undergraduate/ug-courses/ams-315.html">AMS315 Data Analysis</a> at SBU: Teaching Assistent, 2026 Spring & Fall.</p>
   </section>
 
   <section class="content-section">
