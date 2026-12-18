@@ -54,8 +54,8 @@ description: About Yunpeng Chu and research interests.
     </div>
 
     <div class="news-row">
-      <time>Dec 2025</time>
-      <p>So excited to join ISC 2026 Competition. See you in Hamburg, Germany!</p>
+      <time>Dec 2026</time>
+      <p>So excited to join Prof. Xubo Shi's lab as research assistant during this winter</p>
     </div>
   </section>
 </div>
